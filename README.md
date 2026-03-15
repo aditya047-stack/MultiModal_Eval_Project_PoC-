@@ -31,8 +31,13 @@ The project description is as follow:
 -Hence we evaluate the RAG System.
 -For Traces and observability only we used LangSmith.
 
-
 Lastly it is integrated for fastapi.
+
+What other or different approaches should be taken?
+--->1.The evaluation pipeline could include llm-as-judge or humna-in-loop.
+2.There are several reason for this addition .
+3.Reasons are ,by this we would not just evaluate system we might improve the scores of it.
+4.Pipeline would be [Rag output -->llm-as-judge --> human-in-loop (for correctness and future answer betterment) ---> Store in database(Vector database)(for future ).This might increase score indirectly but it ensure correctness and beliefness.
 
 
 
